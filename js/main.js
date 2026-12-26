@@ -1,0 +1,1 @@
+const b=document.querySelector(".menu"),n=document.querySelector(".nav");b?.addEventListener("click",()=>{const open=n.classList.toggle("open");b.setAttribute("aria-expanded",String(open));});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&n?.classList.contains("open")){n.classList.remove("open");b.setAttribute("aria-expanded","false");b.focus()}});
